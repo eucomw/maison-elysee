@@ -96,3 +96,16 @@
 .hero-image-secondary {
   background-color: #FFFFFF;
 }
+
+@media (width >= 1280px) {
+  .hero-image-secondary {
+    width: 45%;
+    height: 250px;
+    left: -20px;
+    bottom: 0;
+    object-fit: cover;
+    object-position: center;
+    transform: none;
+    border: 6px solid var(--bg-color);
+  }
+}
