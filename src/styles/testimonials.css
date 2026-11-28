@@ -1,0 +1,51 @@
+#testimonials {
+  background-color: var(--bg-color);
+}
+
+.carousel {
+  overflow: hidden;
+  width: 100%;
+}
+
+.carousel-track {
+  display: flex;
+  width: max-content;
+  animation: carousel-scroll 35s linear infinite;
+}
+
+.carousel-group {
+  display: flex;
+  gap: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+.carousel:hover .carousel-track {
+  animation-play-state: paused;
+}
+
+@keyframes carousel-scroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.testimonial-disclaimer {
+  text-align: center;
+  font-size: 0.75rem;
+  color: var(--second-text-color);
+  margin-top: 2rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .carousel-track {
+    animation: none;
+  }
+
+  .carousel {
+    overflow-x: auto;
+  }
+}

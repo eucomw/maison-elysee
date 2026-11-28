@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700;800&display=swap');
+
+:root {
+  /* Cores */
+  --bg-color: #F5F1E8;
+  --text-color: #141414;
+  --second-text-color: #737373;
+  --light-text-color: #FFFFFF;
+  --light-gray: #F8F8F8;
+  --primary-color: #B49A68;
+  --secondary-color: #D8CFC0;
+  --dark-color: #141414;
+
+  /* Fontes */
+  --font-family: 'Montserrat', sans-serif;
+  --font-heading: 'Cormorant Garamond', serif;
+
+  /* Peso das fontes */
+  --fw-base: 400;
+  --fw-md: 500;
+  --fw-bold: 800;
+}
+
+/* Reset CSS */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-heading);
+  font-weight: 600;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button, input, textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+section[id] {
+  scroll-margin-top: 100px;
+}

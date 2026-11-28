@@ -1,0 +1,129 @@
+#contact {
+  background-color: var(--dark-color);
+  color: var(--light-text-color);
+}
+
+.contact-content {
+  align-items: center;
+  gap: 3rem;
+}
+
+.contact-text {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.contact-text > span {
+  color: var(--primary-color);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 4px;
+}
+
+.contact-text h2 {
+  font-size: 3rem;
+  line-height: 1.1;
+}
+
+.contact-text p {
+  color: var(--secondary-color);
+  font-size: 0.9rem;
+  line-height: 1.8;
+}
+
+.contact-info {
+  border-left: 2px solid var(--primary-color);
+  padding-left: 1.5rem;
+  margin-top: 1rem;
+}
+
+.contact-info h3 {
+  color: var(--primary-color);
+  font-size: 1.8rem;
+}
+
+.contact-form {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.contact-form h3 {
+  font-size: 2rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.form-group label {
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 0.875rem;
+  border: 1px solid var(--secondary-color);
+  background-color: #FFFFFF;
+  border-radius: 4px;
+  font-family: var(--font-family);
+  font-size: 0.85rem;
+  color: var(--text-color);
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: 2px solid var(--primary-color);
+  outline-offset: 1px;
+}
+
+.form-group textarea {
+  resize: vertical;
+}
+
+.contact-form button {
+  width: 100%;
+}
+
+@media (width >= 1280px) {
+  .contact-text h2 {
+    font-size: 4rem;
+  }
+
+  .contact-form {
+    padding: 3rem;
+  }
+}
+
+.form-success,
+.form-error {
+  padding: 1rem;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+.form-success {
+  background-color: #E6F4EA;
+  color: #216E39;
+}
+
+.form-error {
+  background-color: #FCE8E6;
+  color: #B3261E;
+}
+
+.contact-form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

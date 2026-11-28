@@ -1,0 +1,90 @@
+.pricing-card {
+  position: relative;
+  background-color: #FFFFFF;
+  border: 1px solid var(--secondary-color);
+  padding: 2.5rem 1.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  text-align: center;
+}
+
+.pricing-card h3 {
+  font-size: 2.2rem;
+}
+
+.pricing-card p {
+  font-size: 0.875rem;
+  color: var(--second-text-color);
+}
+
+.plan-price {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 0.3rem;
+  color: #8A7040;
+}
+
+.plan-price strong {
+  font-family: var(--font-heading);
+  font-size: 4rem;
+  line-height: 1;
+}
+
+.plan-price small {
+  font-size: 0.8rem;
+}
+
+.pricing-card ul {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  text-align: left;
+  font-size: 0.85rem;
+  padding-block: 1rem;
+}
+
+.plan-button {
+  display: block;
+  background-color: var(--primary-color);
+  color: var(--dark-color);
+  padding: 1rem;
+  font-weight: 600;
+  font-size: 0.875rem;
+  border-radius: 4px;
+  margin-top: auto;
+  transition: background-color 0.3s;
+}
+
+.plan-button:hover {
+  background-color: #CBB58A;
+}
+
+.pricing-card.featured {
+  background-color: var(--dark-color);
+  color: var(--light-text-color);
+  border-color: var(--primary-color);
+}
+
+.featured p {
+  color: var(--secondary-color);
+}
+
+.featured .plan-price {
+  color: var(--primary-color);
+}
+
+.plan-badge {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: var(--primary-color);
+  color: var(--dark-color);
+  padding: 0.4rem 1rem;
+  font-size: 0.65rem;
+  font-weight: 700;
+  white-space: nowrap;
+  letter-spacing: 1px;
+}

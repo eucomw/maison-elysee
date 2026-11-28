@@ -1,0 +1,18 @@
+#pricing {
+  background-color: #EDE7DC;
+}
+
+.pricing-grid {
+  gap: 2rem;
+  padding-top: 1rem;
+}
+
+@media (width >= 1280px) {
+  .pricing-grid {
+    gap: 1.5rem;
+  }
+
+  .pricing-card.featured {
+    transform: translateY(-12px);
+  }
+}
