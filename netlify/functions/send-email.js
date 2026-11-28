@@ -9,7 +9,17 @@ export const handler = async (event) => {
   }
 
   try {
-    const { name, email, subject, message } = JSON.parse(event.body);
+    const { name, email, subject, message, website } =
+  JSON.parse(event.body);
+
+if (website) {
+  return {
+    statusCode: 400,
+    body: JSON.stringify({
+      message: 'Solicitação inválida.'
+    })
+  };
+}
 
     if (!name || !email || !subject || !message) {
       return {

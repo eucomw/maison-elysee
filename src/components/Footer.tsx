@@ -47,7 +47,6 @@ export default function Footer() {
             Todos os direitos reservados.
           </p>
 
-          <p>Projeto acadêmico — UNIPAR</p>
         </div>
 
       </div>
